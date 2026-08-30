@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MKS</title>
+    <link rel="icon" type="image/png" href="images/logo3.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+
+<body>
+
+    <!-- ===== NAVIGATION ===== -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo" aria-label="Home">
+                <img src="images/logo3.png" alt="Logo" style="height:42px; width:auto; display:block; object-fit:contain;" />
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#testimonials">Testimonials</a></li>
+                <li><a href="#blog">Blog</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" title="Toggle theme">
+                    <i class="fas fa-sun" id="themeIcon"></i>
+                </button>
+                <button class="hamburger" id="hamburger">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="home">
+        <div class="hero-bg-grid"></div>
+        <div class="hero-container">
+            <div class="hero-content">
+                <p class="hero-eyebrow"><span class="dot"></span> Available for work</p>
+                <h1 class="hero-title">
+                    Hi, I'm <span class="highlight">Manoj Kumar Sharma</span><br />
+                    Full‑Stack Developer
+                </h1>
+                <p class="hero-subtitle">
+                    I build clean, fast, and accessible web experiences — from pixel-perfect UIs to resilient backend
+                    systems.
+                </p>
+                <div class="hero-cta">
+                    <a href="#projects" class="btn btn-primary">View My Work</a>
+                    <a href="#contact" class="btn btn-ghost">Get In Touch</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat"><span class="stat-num" data-count="50">0</span><span
+                            class="stat-label">Projects</span></div>
+                    <div class="stat-divider"></div>
+                    <div class="stat"><span class="stat-num" data-count="5">0</span><span class="stat-label">Years
+                            Exp.</span></div>
+                    <div class="stat-divider"></div>
+                    <div class="stat"><span class="stat-num" data-count="30">0</span><span
+                            class="stat-label">Clients</span></div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="hero-avatar-ring">
+                    <div class="hero-avatar">
+                        <img src="mks.jpg" alt="Manoj Kumar Sharma" style="width:100%; height:100%; object-fit:cover; border-radius:50%;" />
+                    </div>
+                </div>
+                <div class="hero-badge badge-1"><i class="fab fa-react"></i> React</div>
+                <div class="hero-badge badge-2"><i class="fab fa-php"></i> PHP</div>
+                <div class="hero-badge badge-3"><i class="fas fa-database"></i> MySQL</div>
+            </div>
+        </div>
+        <a href="#about" class="scroll-down"><i class="fas fa-chevron-down"></i></a>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section class="section about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-eyebrow">Who I Am</p>
+                <h2 class="section-title">About Me</h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p>I'm a passionate full-stack developer with 5+ years of experience crafting web applications that
+                        are both functional and beautiful. I specialize in React, PHP, and modern JavaScript ecosystems.
+                    </p>
+                    <p>When I'm not coding, I'm exploring design systems, contributing to open source, or writing
+                        articles about web development best practices.</p>
+                    <div class="about-tags">
+                        <span class="tag">Problem Solver</span>
+                        <span class="tag">Team Player</span>
+                        <span class="tag">Open Source</span>
+                        <span class="tag">Clean Code</span>
+                    </div>
+                    <a href="assets/images/resume.pdf" download class="btn btn-primary mt-2">
+                        <i class="fas fa-download"></i> Download Resume
+                    </a>
+                </div>
+                <div class="about-cards">
+                    <div class="info-card">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div><strong>Location</strong><span>Kathmandu, Nepal</span></div>
+                    </div>
+                    <div class="info-card">
+                        <i class="fas fa-envelope"></i>
+                        <div><strong>Email</strong><span>john@example.com</span></div>
+                    </div>
+                    <div class="info-card">
+                        <i class="fas fa-briefcase"></i>
+                        <div><strong>Freelance</strong><span>Available</span></div>
+                    </div>
+                    <div class="info-card">
+                        <i class="fas fa-language"></i>
+                        <div><strong>Languages</strong><span>English, Nepali</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SKILLS ===== -->
+    <section class="section skills" id="skills">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-eyebrow">What I Use</p>
+                <h2 class="section-title">Skills & Technologies</h2>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3><i class="fas fa-code"></i> Frontend</h3>
+                    <div class="skill-items">
+                        <div class="skill-item"><span>HTML5 / CSS3</span>
+                            <div class="skill-bar">
+                                <div class="skill-fill" data-w="95"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item"><span>JavaScript (ES6+)</span>
+                            <div class="skill-bar">
+                                <div class="skill-fill" data-w="90"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item"><span>React.js</span>
+                            <div class="skill-bar">
+                                <div class="skill-fill" data-w="88"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item"><span>TypeScript</span>
+                            <div class="skill-bar">
+                                <div class="skill-fill" data-w="75"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3><i class="fas fa-server"></i> Backend</h3>
+                    <div class="skill-items">
+                        <div class="skill-item"><span>PHP</span>
+                            <div class="skill-bar">
+                                <div class="skill-fill" data-w="85"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item"><span>Node.js</span>
+                            <div class="skill-bar">
+                                <div class="skill-fill" data-w="78"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item"><span>MySQL / PostgreSQL</span>
+                            <div class="skill-bar">
+                                <div class="skill-fill" data-w="80"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item"><span>REST APIs</span>
+                            <div class="skill-bar">
+                                <div class="skill-fill" data-w="88"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3><i class="fas fa-tools"></i> Tools</h3>
+                    <div class="skill-items">
+                        <div class="skill-item"><span>Git / GitHub</span>
+                            <div class="skill-bar">
+                                <div class="skill-fill" data-w="92"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item"><span>Docker</span>
+                            <div class="skill-bar">
+                                <div class="skill-fill" data-w="70"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item"><span>Figma</span>
+                            <div class="skill-bar">
+                                <div class="skill-fill" data-w="72"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item"><span>VS Code</span>
+                            <div class="skill-bar">
+                                <div class="skill-fill" data-w="95"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="tech-icons">
+                <div class="tech-icon" title="React"><i class="fab fa-react"></i></div>
+                <div class="tech-icon" title="JavaScript"><i class="fab fa-js"></i></div>
+                <div class="tech-icon" title="PHP"><i class="fab fa-php"></i></div>
+                <div class="tech-icon" title="HTML5"><i class="fab fa-html5"></i></div>
+                <div class="tech-icon" title="CSS3"><i class="fab fa-css3-alt"></i></div>
+                <div class="tech-icon" title="Node.js"><i class="fab fa-node-js"></i></div>
+                <div class="tech-icon" title="Git"><i class="fab fa-git-alt"></i></div>
+                <div class="tech-icon" title="GitHub"><i class="fab fa-github"></i></div>
+                <div class="tech-icon" title="Docker"><i class="fab fa-docker"></i></div>
+                <div class="tech-icon" title="Linux"><i class="fab fa-linux"></i></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== PROJECTS ===== -->
+    <section class="section projects" id="projects">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-eyebrow">What I've Built</p>
+                <h2 class="section-title">Featured Projects</h2>
+            </div>
+            <div class="project-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="web">Web App</button>
+                <button class="filter-btn" data-filter="mobile">Mobile</button>
+                <button class="filter-btn" data-filter="api">API</button>
+            </div>
+            <div class="projects-grid" id="projectsGrid">
+                <!-- Projects loaded dynamically via JS/API -->
+                <div class="project-card" data-category="web">
+                    <div class="project-img">
+                        <img src="images/ec.png" alt="E-Commerce Platform demo" />
+                    </div>
+                    <div class="project-info">
+                        <span class="project-tag">Web App</span>
+                        <h3>E-Commerce Platform</h3>
+                        <p>A full-stack shopping platform with React frontend and PHP/MySQL backend, featuring cart,
+                            auth, and payments.</p>
+                        <div class="project-stack"><span>React</span><span>PHP</span><span>MySQL</span></div>
+                        <div class="project-links">
+                            <a href="#" class="btn btn-sm"><i class="fas fa-external-link-alt"></i> Live</a>
+                            <a href="#" class="btn btn-sm btn-ghost"><i class="fab fa-github"></i> Code</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card" data-category="api">
+                    <div class="project-img">
+                        <img src="images/data.jpg" alt="Markviz demo" />
+                    </div>
+                    <div class="project-info">
+                        <span class="project-tag">Data Visualization</span>
+                        <h3>Markviz - Marks Visualization System</h3>
+                        <p>A student performance dashboard that transforms academic marks into interactive charts and insights using HTML, CSS, and JavaScript.</p>
+                        <div class="project-stack"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+                        <div class="project-links">
+                            <a href="#" class="btn btn-sm"><i class="fas fa-external-link-alt"></i> Demo</a>
+                            <a href="#" class="btn btn-sm btn-ghost"><i class="fab fa-github"></i> Code</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card" data-category="web">
+                    <div class="project-img">
+                        <img src="images/home-page.png" alt="Blog CMS demo" />
+                    </div>
+                    <div class="project-info">
+                        <span class="project-tag">Web App</span>
+                        <h3>Blog CMS</h3>
+                        <p>A custom content management system with admin panel, rich text editor, and media uploads.</p>
+                        <div class="project-stack"><span>React</span><span>PHP</span><span>MySQL</span></div>
+                        <div class="project-links">
+                            <a href="#" class="btn btn-sm"><i class="fas fa-external-link-alt"></i> Live</a>
+                            <a href="#" class="btn btn-sm btn-ghost"><i class="fab fa-github"></i> Code</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="section-footer">
+                <a href="https://github.com/johndoe" target="_blank" class="btn btn-ghost">
+                    <i class="fab fa-github"></i> View All on GitHub
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== EXPERIENCE ===== -->
+    <section class="section experience" id="experience">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-eyebrow">Where I've Worked</p>
+                <h2 class="section-title">Experience</h2>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3>Senior Full-Stack Developer</h3>
+                            <span class="timeline-date">2022 – Present</span>
+                        </div>
+                        <p class="timeline-company"><i class="fas fa-building"></i> TechCorp Nepal</p>
+                        <p>Led development of enterprise web applications, mentored junior developers, and architected
+                            scalable PHP/React solutions serving 50k+ users.</p>
+                        <div class="timeline-tags"><span>React</span><span>PHP</span><span>AWS</span></div>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3>Full-Stack Developer</h3>
+                            <span class="timeline-date">2020 – 2022</span>
+                        </div>
+                        <p class="timeline-company"><i class="fas fa-building"></i> WebSolutions Pvt Ltd</p>
+                        <p>Built and maintained multiple client websites, developed REST APIs, and implemented CI/CD
+                            pipelines for automated deployment.</p>
+                        <div class="timeline-tags"><span>JavaScript</span><span>MySQL</span><span>Docker</span></div>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3>Junior Web Developer</h3>
+                            <span class="timeline-date">2019 – 2020</span>
+                        </div>
+                        <p class="timeline-company"><i class="fas fa-building"></i> Freelance</p>
+                        <p>Designed and developed websites for small businesses, created custom WordPress themes, and
+                            provided ongoing maintenance.</p>
+                        <div class="timeline-tags"><span>HTML/CSS</span><span>PHP</span><span>WordPress</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== EDUCATION ===== -->
+    <section class="section education" id="education">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-eyebrow">My Background</p>
+                <h2 class="section-title">Education</h2>
+            </div>
+            <div class="edu-grid">
+                <div class="edu-card">
+                    <div class="edu-icon"><i class="fas fa-graduation-cap"></i></div>
+                    <div class="edu-info">
+                        <h3>Bachelor of Computer Science</h3>
+                        <p class="edu-school">Tribhuvan University</p>
+                        <span class="edu-year">2015 – 2019</span>
+                        <p>Graduated with distinction. Specialization in software engineering and database management.
+                        </p>
+                    </div>
+                </div>
+                <div class="edu-card">
+                    <div class="edu-icon"><i class="fas fa-certificate"></i></div>
+                    <div class="edu-info">
+                        <h3>Full-Stack Web Dev Bootcamp</h3>
+                        <p class="edu-school">Udemy / Online</p>
+                        <span class="edu-year">2020</span>
+                        <p>Completed 60+ hours covering React, Node.js, databases, and deployment.</p>
+                    </div>
+                </div>
+                <div class="edu-card">
+                    <div class="edu-icon"><i class="fas fa-award"></i></div>
+                    <div class="edu-info">
+                        <h3>AWS Cloud Practitioner</h3>
+                        <p class="edu-school">Amazon Web Services</p>
+                        <span class="edu-year">2021</span>
+                        <p>Certified in cloud fundamentals, services, and architecture best practices.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== TESTIMONIALS ===== -->
+    <section class="section testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-eyebrow">What Others Say</p>
+                <h2 class="section-title">Testimonials</h2>
+            </div>
+            <div class="testimonials-slider" id="testimonialsSlider">
+                <div class="testimonial-card active">
+                    <div class="testimonial-quote"><i class="fas fa-quote-left"></i></div>
+                    <p>"John delivered our e-commerce platform ahead of schedule with exceptional quality. His attention
+                        to detail and communication throughout the project was outstanding."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar"><i class="fas fa-user"></i></div>
+                        <div><strong>Sarah Johnson</strong><span>CEO, ShopNepal</span></div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-quote"><i class="fas fa-quote-left"></i></div>
+                    <p>"Incredible work ethic and technical skills. John built our REST API from scratch and it's been
+                        running flawlessly at scale for over a year now."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar"><i class="fas fa-user"></i></div>
+                        <div><strong>Mark Williams</strong><span>CTO, DataFlow</span></div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-quote"><i class="fas fa-quote-left"></i></div>
+                    <p>"A true professional. John redesigned our entire website and the results exceeded our
+                        expectations. Traffic went up 40% after launch."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar"><i class="fas fa-user"></i></div>
+                        <div><strong>Priya Sharma</strong><span>Marketing Director, BrandCo</span></div>
+                    </div>
+                </div>
+            </div>
+            <div class="slider-controls">
+                <button class="slider-btn" id="prevBtn"><i class="fas fa-chevron-left"></i></button>
+                <div class="slider-dots" id="sliderDots"></div>
+                <button class="slider-btn" id="nextBtn"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== BLOG ===== -->
+    <section class="section blog" id="blog">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-eyebrow">My Thoughts</p>
+                <h2 class="section-title">Blog / Articles</h2>
+            </div>
+            <div class="blog-grid" id="blogGrid">
+                <!-- Articles loaded dynamically -->
+                <article class="blog-card">
+                    <div class="blog-img"><i class="fas fa-blog"></i></div>
+                    <div class="blog-info">
+                        <div class="blog-meta"><span><i class="fas fa-calendar"></i> Jan 15, 2025</span><span><i
+                                    class="fas fa-tag"></i> React</span></div>
+                        <h3>Building Scalable React Applications</h3>
+                        <p>Learn how to structure large React projects with proper state management, code splitting, and
+                            performance optimization techniques.</p>
+                        <a href="blog-post.html?id=1" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+                <article class="blog-card">
+                    <div class="blog-img"><i class="fas fa-server"></i></div>
+                    <div class="blog-info">
+                        <div class="blog-meta"><span><i class="fas fa-calendar"></i> Feb 3, 2025</span><span><i
+                                    class="fas fa-tag"></i> PHP</span></div>
+                        <h3>PHP 8 Features You Should Know</h3>
+                        <p>A deep dive into PHP 8's most powerful new features including named arguments, match
+                            expressions, and nullsafe operators.</p>
+                        <a href="blog-post.html?id=2" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+                <article class="blog-card">
+                    <div class="blog-img"><i class="fas fa-shield-alt"></i></div>
+                    <div class="blog-info">
+                        <div class="blog-meta"><span><i class="fas fa-calendar"></i> Mar 20, 2025</span><span><i
+                                    class="fas fa-tag"></i> Security</span></div>
+                        <h3>Web Security Best Practices in 2025</h3>
+                        <p>From SQL injection to XSS attacks — how to properly secure your web applications against
+                            modern threats.</p>
+                        <a href="blog-post.html?id=3" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+            </div>
+            <div class="section-footer">
+                <a href="blog.html" class="btn btn-ghost">View All Articles</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-eyebrow">Let's Talk</p>
+                <h2 class="section-title">Get In Touch</h2>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <p>I'm currently available for freelance projects and full-time positions. Drop me a message and
+                        I'll get back to you within 24 hours.</p>
+                    <div class="contact-links">
+                        <a href="mailto:john@example.com"><i class="fas fa-envelope"></i> john@example.com</a>
+                        <a href="tel:+9779800000000"><i class="fas fa-phone"></i> +977 98-0000-0000</a>
+                        <a href="https://github.com/johndoe" target="_blank"><i class="fab fa-github"></i>
+                            github.com/johndoe</a>
+                        <a href="https://linkedin.com/in/johndoe" target="_blank"><i class="fab fa-linkedin"></i>
+                            linkedin.com/in/johndoe</a>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" placeholder="Your name" required />
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" placeholder="your@email.com" required />
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" placeholder="Project inquiry" required />
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..."
+                            required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">
+                        <i class="fas fa-paper-plane"></i> Send Message
+                    </button>
+                    <div class="form-status" id="formStatus"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="#home" class="nav-logo" aria-label="Home">
+                        <img src="images/logo3.png" alt="Logo" style="height:42px; width:auto; display:block; object-fit:contain;" />
+                    </a>
+                    <p>Building digital experiences with clean code and creative thinking.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#blog">Blog</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h4>Connect</h4>
+                    <div class="social-icons">
+                        <a href="https://github.com/johndoe" target="_blank"><i class="fab fa-github"></i></a>
+                        <a href="https://linkedin.com/in/johndoe" target="_blank"><i class="fab fa-linkedin"></i></a>
+                        <a href="https://instagram.com/johndoe" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="https://facebook.com/johndoe" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span id="year"></span> Manoj Kumar Sharma. Built with <i class="fas fa-heart"></i> using HTML, CSS, JS
+                    & PHP.</p>
+                <a href="login.html" class="admin-link"><i class="fas fa-lock"></i> Admin</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===== BACK TO TOP ===== -->
+    <button class="back-to-top" id="backToTop"><i class="fas fa-chevron-up"></i></button>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
