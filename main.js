@@ -175,26 +175,6 @@ document.addEventListener('DOMContentLoaded', () => {
   }
   startAuto();
 
-  /* --------- CONTACT FORM --------- */
-  const contactForm = document.getElementById('contactForm');
-  const formStatus  = document.getElementById('formStatus');
-
-  if (contactForm) {
-    contactForm.addEventListener('submit', (e) => {
-      e.preventDefault();
-      const btn = contactForm.querySelector('button[type=submit]');
-      btn.textContent = 'Sending…';
-      btn.disabled = true;
-
-      formStatus.className = 'form-status success';
-      formStatus.textContent = '✓ Message drafted locally. Please email me directly to send it.';
-      contactForm.reset();
-
-      btn.textContent = 'Send Message';
-      btn.disabled = false;
-    });
-  }
-
   function escHtml(str) {
     const d = document.createElement('div');
     d.textContent = str;

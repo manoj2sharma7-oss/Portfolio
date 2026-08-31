@@ -21,7 +21,8 @@
     <nav class="navbar" id="navbar">
         <div class="nav-container">
             <a href="#home" class="nav-logo" aria-label="Home">
-                <img src="images/logo3.png" alt="Logo" style="height:42px; width:auto; display:block; object-fit:contain;" />
+                <img src="images/logo3.png" alt="Logo"
+                    style="height:42px; width:auto; display:block; object-fit:contain;" />
             </a>
             <ul class="nav-links" id="navLinks">
                 <li><a href="#home">Home</a></li>
@@ -64,25 +65,27 @@
                     <a href="#contact" class="btn btn-ghost">Get In Touch</a>
                 </div>
                 <div class="hero-stats">
-                    <div class="stat"><span class="stat-num" data-count="50">0</span><span
+                    <div class="stat"><span class="stat-num" data-count="10">0</span><span
                             class="stat-label">Projects</span></div>
                     <div class="stat-divider"></div>
-                    <div class="stat"><span class="stat-num" data-count="5">0</span><span class="stat-label">Years
+                    <div class="stat"><span class="stat-num" data-count="3">0</span><span class="stat-label">Years
                             Exp.</span></div>
                     <div class="stat-divider"></div>
-                    <div class="stat"><span class="stat-num" data-count="30">0</span><span
+                    <div class="stat"><span class="stat-num" data-count="8">0</span><span
                             class="stat-label">Clients</span></div>
                 </div>
             </div>
             <div class="hero-visual">
                 <div class="hero-avatar-ring">
                     <div class="hero-avatar">
-                        <img src="mks.jpg" alt="Manoj Kumar Sharma" style="width:100%; height:100%; object-fit:cover; border-radius:50%;" />
+                        <img src="mks.jpg" alt="Manoj Kumar Sharma"
+                            style="width:100%; height:100%; object-fit:cover; border-radius:50%;" />
                     </div>
                 </div>
                 <div class="hero-badge badge-1"><i class="fab fa-react"></i> React</div>
+                <div class="hero-badge badge-3"><i class="fab fa-python"></i> Python</div>
                 <div class="hero-badge badge-2"><i class="fab fa-php"></i> PHP</div>
-                <div class="hero-badge badge-3"><i class="fas fa-database"></i> MySQL</div>
+                <!-- <div class="hero-badge badge-4"><i class="fas fa-database"></i> MySQL</div> -->
             </div>
         </div>
         <a href="#about" class="scroll-down"><i class="fas fa-chevron-down"></i></a>
@@ -97,8 +100,9 @@
             </div>
             <div class="about-grid">
                 <div class="about-text">
-                    <p>I'm a passionate full-stack developer with 5+ years of experience crafting web applications that
-                        are both functional and beautiful. I specialize in React, PHP, and modern JavaScript ecosystems.
+                    <p>I'm a passionate full-stack developer with 2+ years of experience crafting web applications that
+                        are both functional and beautiful. I specialize in React, PHP, Python and modern JavaScript
+                        ecosystems.
                     </p>
                     <p>When I'm not coding, I'm exploring design systems, contributing to open source, or writing
                         articles about web development best practices.</p>
@@ -115,11 +119,11 @@
                 <div class="about-cards">
                     <div class="info-card">
                         <i class="fas fa-map-marker-alt"></i>
-                        <div><strong>Location</strong><span>Kathmandu, Nepal</span></div>
+                        <div><strong>Location</strong><span>Kohalpur, Nepal</span></div>
                     </div>
                     <div class="info-card">
                         <i class="fas fa-envelope"></i>
-                        <div><strong>Email</strong><span>john@example.com</span></div>
+                        <div><strong>Email</strong><span>manoj7sharma8@gmail.com</span></div>
                     </div>
                     <div class="info-card">
                         <i class="fas fa-briefcase"></i>
@@ -247,7 +251,7 @@
                 <button class="filter-btn" data-filter="api">API</button>
             </div>
             <div class="projects-grid" id="projectsGrid">
-                <!-- Projects loaded dynamically via JS/API -->
+
                 <div class="project-card" data-category="web">
                     <div class="project-img">
                         <img src="images/ec.png" alt="E-Commerce Platform demo" />
@@ -257,7 +261,9 @@
                         <h3>E-Commerce Platform</h3>
                         <p>A full-stack shopping platform with React frontend and PHP/MySQL backend, featuring cart,
                             auth, and payments.</p>
-                        <div class="project-stack"><span>React</span><span>PHP</span><span>MySQL</span></div>
+                        <div class="project-stack">
+                            <span>React</span><span>PHP</span><span>MySQL</span><span>JavaScript</span>
+                        </div>
                         <div class="project-links">
                             <a href="#" class="btn btn-sm"><i class="fas fa-external-link-alt"></i> Live</a>
                             <a href="#" class="btn btn-sm btn-ghost"><i class="fab fa-github"></i> Code</a>
@@ -271,8 +277,11 @@
                     <div class="project-info">
                         <span class="project-tag">Data Visualization</span>
                         <h3>Markviz - Marks Visualization System</h3>
-                        <p>A student performance dashboard that transforms academic marks into interactive charts and insights using HTML, CSS, and JavaScript.</p>
-                        <div class="project-stack"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+                        <p>A student performance dashboard that transforms academic marks into interactive charts and
+                            insights using HTML, CSS, and JavaScript.</p>
+                        <div class="project-stack">
+                            <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Python</span>
+                        </div>
                         <div class="project-links">
                             <a href="#" class="btn btn-sm"><i class="fas fa-external-link-alt"></i> Demo</a>
                             <a href="#" class="btn btn-sm btn-ghost"><i class="fab fa-github"></i> Code</a>
@@ -281,13 +290,16 @@
                 </div>
                 <div class="project-card" data-category="web">
                     <div class="project-img">
-                        <img src="images/home-page.png" alt="Blog CMS demo" />
+                        <img src="images/home-page.png" alt="Clinic Management System demo" />
                     </div>
                     <div class="project-info">
                         <span class="project-tag">Web App</span>
-                        <h3>Blog CMS</h3>
-                        <p>A custom content management system with admin panel, rich text editor, and media uploads.</p>
-                        <div class="project-stack"><span>React</span><span>PHP</span><span>MySQL</span></div>
+                        <h3>Clinic Management System</h3>
+                        <p>A comprehensive solution for managing clinic operations, including patient records,
+                            appointments, and billing.</p>
+                        <div class="project-stack">
+                            <span>React</span><span>PHP</span><span>MySQL</span><span>JavaScript</span>
+                        </div>
                         <div class="project-links">
                             <a href="#" class="btn btn-sm"><i class="fas fa-external-link-alt"></i> Live</a>
                             <a href="#" class="btn btn-sm btn-ghost"><i class="fab fa-github"></i> Code</a>
@@ -296,7 +308,7 @@
                 </div>
             </div>
             <div class="section-footer">
-                <a href="https://github.com/johndoe" target="_blank" class="btn btn-ghost">
+                <a href="https://github.com/manoj2sharma7-oss" target="_blank" class="btn btn-ghost">
                     <i class="fab fa-github"></i> View All on GitHub
                 </a>
             </div>
@@ -315,12 +327,12 @@
                     <div class="timeline-marker"></div>
                     <div class="timeline-content">
                         <div class="timeline-header">
-                            <h3>Senior Full-Stack Developer</h3>
-                            <span class="timeline-date">2022 – Present</span>
+                            <h3>Freelance Web Developer</h3>
+                            <span class="timeline-date">2026 – Present</span>
                         </div>
-                        <p class="timeline-company"><i class="fas fa-building"></i> TechCorp Nepal</p>
-                        <p>Led development of enterprise web applications, mentored junior developers, and architected
-                            scalable PHP/React solutions serving 50k+ users.</p>
+                        <p class="timeline-company"><i class="fas fa-building"></i> MKS IT Solution </p>
+                        <p>Provided freelance web development services to various clients, delivering custom websites
+                            and applications.</p>
                         <div class="timeline-tags"><span>React</span><span>PHP</span><span>AWS</span></div>
                     </div>
                 </div>
@@ -328,12 +340,12 @@
                     <div class="timeline-marker"></div>
                     <div class="timeline-content">
                         <div class="timeline-header">
-                            <h3>Full-Stack Developer</h3>
-                            <span class="timeline-date">2020 – 2022</span>
+                            <h3>Intern Web Developer</h3>
+                            <span class="timeline-date">2025 – 2026</span>
                         </div>
-                        <p class="timeline-company"><i class="fas fa-building"></i> WebSolutions Pvt Ltd</p>
-                        <p>Built and maintained multiple client websites, developed REST APIs, and implemented CI/CD
-                            pipelines for automated deployment.</p>
+                        <p class="timeline-company"><i class="fas fa-building"></i>Web Solution</p>
+                        <p>Assisted in the development and maintenance of client websites, gaining hands-on experience
+                            with web technologies and development practices.</p>
                         <div class="timeline-tags"><span>JavaScript</span><span>MySQL</span><span>Docker</span></div>
                     </div>
                 </div>
@@ -341,10 +353,10 @@
                     <div class="timeline-marker"></div>
                     <div class="timeline-content">
                         <div class="timeline-header">
-                            <h3>Junior Web Developer</h3>
-                            <span class="timeline-date">2019 – 2020</span>
+                            <h3>CTO & Full Stack Developer</h3>
+                            <span class="timeline-date">2024 – 2025</span>
                         </div>
-                        <p class="timeline-company"><i class="fas fa-building"></i> Freelance</p>
+                        <p class="timeline-company"><i class="fas fa-building"></i> MKS IT Solution </p>
                         <p>Designed and developed websites for small businesses, created custom WordPress themes, and
                             provided ongoing maintenance.</p>
                         <div class="timeline-tags"><span>HTML/CSS</span><span>PHP</span><span>WordPress</span></div>
@@ -365,29 +377,32 @@
                 <div class="edu-card">
                     <div class="edu-icon"><i class="fas fa-graduation-cap"></i></div>
                     <div class="edu-info">
-                        <h3>Bachelor of Computer Science</h3>
+                        <h3>Bachelor of Computer Applications</h3>
                         <p class="edu-school">Tribhuvan University</p>
-                        <span class="edu-year">2015 – 2019</span>
-                        <p>Graduated with distinction. Specialization in software engineering and database management.
+                        <span class="edu-year">2025 – Present</span>
+                        <p>Currently pursuing a degree in computer applications with a focus on software development and
+                            web technologies.
                         </p>
                     </div>
                 </div>
                 <div class="edu-card">
                     <div class="edu-icon"><i class="fas fa-certificate"></i></div>
                     <div class="edu-info">
-                        <h3>Full-Stack Web Dev Bootcamp</h3>
-                        <p class="edu-school">Udemy / Online</p>
-                        <span class="edu-year">2020</span>
-                        <p>Completed 60+ hours covering React, Node.js, databases, and deployment.</p>
+                        <h3>Diploma in Computer Engineering</h3>
+                        <p class="edu-school">Rapti Engineering College</p>
+                        <span class="edu-year">2022 – 2025</span>
+                        <p>Completed a comprehensive diploma program in computer engineering, gaining knowledge in
+                            programming,electronics, and computer systems.</p>
                     </div>
                 </div>
                 <div class="edu-card">
                     <div class="edu-icon"><i class="fas fa-award"></i></div>
                     <div class="edu-info">
                         <h3>AWS Cloud Practitioner</h3>
-                        <p class="edu-school">Amazon Web Services</p>
-                        <span class="edu-year">2021</span>
-                        <p>Certified in cloud fundamentals, services, and architecture best practices.</p>
+                        <p class="edu-school">Nest Nepal</p>
+                        <span class="edu-year">2025</span>
+                        <p>Completed the AWS Cloud Practitioner certification, demonstrating knowledge in cloud
+                            fundamentals, services, and architecture best practices.</p>
                     </div>
                 </div>
             </div>
@@ -404,7 +419,8 @@
             <div class="testimonials-slider" id="testimonialsSlider">
                 <div class="testimonial-card active">
                     <div class="testimonial-quote"><i class="fas fa-quote-left"></i></div>
-                    <p>"John delivered our e-commerce platform ahead of schedule with exceptional quality. His attention
+                    <p>"MKS IT Solution delivered our e-commerce platform ahead of schedule with exceptional quality.
+                        His attention
                         to detail and communication throughout the project was outstanding."</p>
                     <div class="testimonial-author">
                         <div class="author-avatar"><i class="fas fa-user"></i></div>
@@ -499,12 +515,14 @@
                     <p>I'm currently available for freelance projects and full-time positions. Drop me a message and
                         I'll get back to you within 24 hours.</p>
                     <div class="contact-links">
-                        <a href="mailto:john@example.com"><i class="fas fa-envelope"></i> john@example.com</a>
-                        <a href="tel:+9779800000000"><i class="fas fa-phone"></i> +977 98-0000-0000</a>
-                        <a href="https://github.com/johndoe" target="_blank"><i class="fab fa-github"></i>
-                            github.com/johndoe</a>
-                        <a href="https://linkedin.com/in/johndoe" target="_blank"><i class="fab fa-linkedin"></i>
-                            linkedin.com/in/johndoe</a>
+                        <a href="mailto:manoj7sharma8@gmail.com"><i class="fas fa-envelope"></i>
+                            manoj7sharma8@gmail.com</a>
+                        <a href="tel:+9779800544999"><i class="fas fa-phone"></i> 9800544999</a>
+                        <a href="https://github.com/manoj2sharma7-oss" target="_blank"><i class="fab fa-github"></i>
+                            github.com/manoj2sharma7-oss</a>
+                        <a href="https://linkedin.com/in/manoj2sharma7-oss" target="_blank"><i
+                                class="fab fa-linkedin"></i>
+                            linkedin.com/in/manoj2sharma7-oss</a>
                     </div>
                 </div>
                 <form class="contact-form" id="contactForm">
@@ -542,9 +560,10 @@
             <div class="footer-top">
                 <div class="footer-brand">
                     <a href="#home" class="nav-logo" aria-label="Home">
-                        <img src="images/logo3.png" alt="Logo" style="height:42px; width:auto; display:block; object-fit:contain;" />
+                        <img src="images/logo3.png" alt="Logo"
+                            style="height:42px; width:auto; display:block; object-fit:contain;" />
                     </a>
-                    <p>Building digital experiences with clean code and creative thinking.</p>
+                    <p>Building digital experiences with clean code and creative thinking. Make a difference and Feel the impact!</p>
                 </div>
                 <div class="footer-links">
                     <h4>Navigation</h4>
@@ -559,17 +578,16 @@
                 <div class="footer-social">
                     <h4>Connect</h4>
                     <div class="social-icons">
-                        <a href="https://github.com/johndoe" target="_blank"><i class="fab fa-github"></i></a>
-                        <a href="https://linkedin.com/in/johndoe" target="_blank"><i class="fab fa-linkedin"></i></a>
-                        <a href="https://instagram.com/johndoe" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="https://github.com/manoj2sharma7-oss" target="_blank"><i class="fab fa-github"></i></a>
+                        <a href="https://linkedin.com/in/mks" target="_blank"><i class="fab fa-linkedin"></i></a>
+                        <a href="https://instagram.com/john" target="_blank"><i class="fab fa-instagram"></i></a>
                         <a href="https://facebook.com/johndoe" target="_blank"><i class="fab fa-facebook-f"></i></a>
                     </div>
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; <span id="year"></span> Manoj Kumar Sharma. Built with <i class="fas fa-heart"></i> using HTML, CSS, JS
-                    & PHP.</p>
-                <a href="login.html" class="admin-link"><i class="fas fa-lock"></i> Admin</a>
+                <p>&copy; <span id="year"></span> Manoj Kumar Sharma. All rights reserved. | Built with <i
+                        class="fas fa-heart"></i></p>
             </div>
         </div>
     </footer>
