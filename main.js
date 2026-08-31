@@ -28,28 +28,31 @@ document.addEventListener('DOMContentLoaded', () => {
 
   /* --------- NAVBAR SCROLL --------- */
   const navbar = document.getElementById('navbar');
-  window.addEventListener('scroll', () => {
-    navbar.classList.toggle('scrolled', window.scrollY > 20);
-    updateBackToTop();
-    updateActiveNav();
-  });
+  if (navbar) {
+    window.addEventListener('scroll', () => {
+      navbar.classList.toggle('scrolled', window.scrollY > 20);
+      updateBackToTop();
+      updateActiveNav();
+    });
+  }
 
   /* --------- HAMBURGER MENU --------- */
   const hamburger = document.getElementById('hamburger');
   const navLinks  = document.getElementById('navLinks');
 
-  hamburger.addEventListener('click', () => {
-    hamburger.classList.toggle('open');
-    navLinks.classList.toggle('open');
-  });
-
-  // Close menu on nav link click
-  navLinks.querySelectorAll('a').forEach(link => {
-    link.addEventListener('click', () => {
-      hamburger.classList.remove('open');
-      navLinks.classList.remove('open');
+  if (hamburger && navLinks) {
+    hamburger.addEventListener('click', () => {
+      hamburger.classList.toggle('open');
+      navLinks.classList.toggle('open');
     });
-  });
+
+    navLinks.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        hamburger.classList.remove('open');
+        navLinks.classList.remove('open');
+      });
+    });
+  }
 
   /* --------- ACTIVE NAV LINK --------- */
   function updateActiveNav() {
@@ -69,11 +72,16 @@ document.addEventListener('DOMContentLoaded', () => {
   /* --------- BACK TO TOP --------- */
   const backToTop = document.getElementById('backToTop');
   function updateBackToTop() {
-    backToTop.classList.toggle('visible', window.scrollY > 400);
+    if (backToTop) {
+      backToTop.classList.toggle('visible', window.scrollY > 400);
+    }
   }
-  backToTop.addEventListener('click', () => {
-    window.scrollTo({ top: 0, behavior: 'smooth' });
-  });
+
+  if (backToTop) {
+    backToTop.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  }
 
   /* --------- FOOTER YEAR --------- */
   const yearEl = document.getElementById('year');
@@ -167,8 +175,11 @@ document.addEventListener('DOMContentLoaded', () => {
     dotsEl.querySelectorAll('.slider-dot')[current].classList.add('active');
   }
 
-  document.getElementById('prevBtn')?.addEventListener('click', () => { clearInterval(autoTimer); goTo(current - 1); startAuto(); });
-  document.getElementById('nextBtn')?.addEventListener('click', () => { clearInterval(autoTimer); goTo(current + 1); startAuto(); });
+  const prevBtn = document.getElementById('prevBtn');
+  const nextBtn = document.getElementById('nextBtn');
+
+  prevBtn?.addEventListener('click', () => { clearInterval(autoTimer); goTo(current - 1); startAuto(); });
+  nextBtn?.addEventListener('click', () => { clearInterval(autoTimer); goTo(current + 1); startAuto(); });
 
   function startAuto() {
     autoTimer = setInterval(() => goTo(current + 1), 5000);
